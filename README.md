@@ -2,7 +2,7 @@
 
 A full-stack web app where students sign up, log in and keep track of their subjects, tasks and deadlines.
 
-**Live demo:** https://your-app-name.onrender.com
+**Live demo:** https://study-planner-1-mges.onrender.com/
 
 > Demo note: this runs on a free plan, so the first load can take ~40 seconds and data resets on restart. Test login: demo@example.com / demo123
 
@@ -48,7 +48,6 @@ npm run dev
 ```
 Then open http://localhost:4000
 
-## What I learned
 ## What I learned
 
 - **Frontend basics:** I built the whole UI with HTML, CSS and plain JavaScript (no framework). I learned how to change the page with the DOM, and how to make it work on phones with media queries.
